@@ -1,0 +1,25 @@
+{
+  "name": "pri",
+  "displayName": "Pri",
+  "description": "A extension for priy and pria  framework that enables frormatting for .pri files. ",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.106.1"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "pri",
+      "aliases": ["Priy", "pri"],
+      "extensions": [".pri"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "pri",
+      "scopeName": "text.html.basic",
+      "path": "./syntaxes/pri.tmLanguage.json"
+    }]
+  }
+}
